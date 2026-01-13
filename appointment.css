@@ -1,0 +1,120 @@
+body {
+    font-family: "Times New Roman",Arial, sans-serif;
+    background-color: #f2fbff;
+}
+
+header {
+    background-color: #d8fff5;
+    text-align: center;
+    color: #0a7c6a;
+    font-size: 15px;
+}
+
+nav {
+    background-color: #e6f4ff;
+    text-align: center;
+    font-size: 18px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #004b8d;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.form-container {
+    width: 220px;
+    margin: auto;
+    background-color: #f9fcff;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    color: #006d6f;
+    font-weight: bold;
+    text-align: center;
+}
+
+.service-label {
+    font-size: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"] {
+    width: 200px;
+    padding: 4px;
+    font-size: 14px;
+    display: block;
+    margin: 5px auto;
+    text-align: center;
+}
+
+input[type="date"] {
+    width: 100px;
+    padding: 4px;
+    font-size: 14px;
+    display: block;
+    margin: 5px auto;
+    text-align: center;
+}
+
+select {
+    width: 160px;
+    padding: 4px;
+    font-size: 14px;
+    display: block;
+    margin: 5px auto;
+    text-align: center;
+}
+
+textarea {
+    width: 100%;
+    height: 35px;
+    padding: 6px;
+    font-size: 14px;
+    border: 1px solid #777;
+    border-radius: 3px;
+    text-align: left;
+    margin-top: 5px;
+}
+
+input::placeholder,
+textarea::placeholder {
+    font-size: 14px;
+    color: #999;
+    text-align: left;
+}
+
+.submit-btn {
+    width: 140px;
+    font-size: 18px;
+    font-weight: 900;
+    color: #fff;
+    background-color: #00b8b8;
+    border: 2px solid #000;
+    display: block;
+    margin: 15px auto;
+    border-radius: 0;
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background-color: #008b8b;
+}
+
+footer {
+    background-color: #0f766e;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}

@@ -1,0 +1,88 @@
+body {
+    font-family: "Times New Roman",Arial, sans-serif;
+    background-color: #f2fbff;
+}
+
+header {
+    background-color: #d8fff5;
+    text-align: center;
+    color: #0a7c6a;
+    font-size: 33px;
+}
+
+nav {
+    background-color: #e6f4ff;
+    text-align: center;
+    font-size: 18px;
+}
+
+nav a.active {
+    background-color: #007bff;
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+    color: #004b8d;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+.container {
+    background-color: white;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th {
+    background-color: #e6f4ff;
+}
+
+th, td {
+    text-align: center;
+}
+
+tr:hover {
+    background-color: #f1f9ff;
+}
+
+label {
+    font-weight: bold;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid #0a7c6a;
+}
+
+footer {
+    background-color: #0f766e;
+    color: white;
+    text-align: center;
+}
+
+.service-list {
+    list-style: disc;      
+}
+
+.service-list li {
+    cursor: pointer;
+}
+
+.service-list li:hover {
+    background-color: #e6f0ff; 
+    color: #0047ab;            
+}
+
+h3 {
+    color: #0b7a6a;
+}
